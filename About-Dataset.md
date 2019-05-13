@@ -1,11 +1,4 @@
-# About Historical Booked Tickets dataset
-
-
-**Table of Contents**
-
-[TOCM]
-
-[TOC]
+# About Tickets Issued Dataset
 
 ## Organization : KSRTC
 
